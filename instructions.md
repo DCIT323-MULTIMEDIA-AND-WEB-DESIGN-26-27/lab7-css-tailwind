@@ -183,12 +183,12 @@ Work on the `part2-css-layout` branch. Build mobile first: the styles with no me
 6. **The tasks table.** Collapse the borders, give the cells padding, style the header row, and stripe the body rows with `tbody tr:nth-child(even)`. A table with five columns can't fit a phone, so wrap it in a box that scrolls sideways on its own, so the page itself never does:
 
    ```html
-   <div class="table-wrap" role="region" aria-label="Tasks table" tabindex="0">
+   <section class="table-wrap" aria-label="Tasks table" tabindex="0">
      <table>...</table>
-   </div>
+   </section>
    ```
 
-   Give `.table-wrap` `overflow-x: auto`. The `tabindex="0"` lets keyboard users scroll it; the `role` and `aria-label` tell a screen reader what it is.
+   Give `.table-wrap` `overflow-x: auto`. The `tabindex="0"` lets keyboard users scroll it; the `aria-label` tells a screen reader what it is.
 7. **The Add task form.**
    - Each label sits above its field. Text fields, the `select` and the `textarea` take the full width of the form, up to a sensible maximum such as `30rem`.
    - The `fieldset` is styled as a group, and the three radio buttons sit in a row with their labels.
@@ -220,6 +220,17 @@ The design has two pages that matter to you:
 | --- | --- |
 | 🌝 Light mode | The page in light mode: Part 3 |
 | 🌚 Dark mode | The same page in dark mode: Part 4 |
+
+### Use the amber colours
+
+Build the **amber** version of the design: its accent is a warm amber glow, and its colour theme is called **Ember** in Figma. It is the one on the Light mode and Dark mode pages, and the one shown below in dark mode at 1440px. The file has other colour versions too (on the pages after these, such as Fire, Ultraviolet, Titanium and Emerald): ignore them for now. A later lab uses them, when the page gets interactive.
+
+![The Launch UI landing page in the amber (Ember) colours, in dark mode at 1440px](design/ember-dark-desktop.jpg)
+
+### The font
+
+The whole design uses **Inter**. The file has no font variable, so select any text layer and read its size, weight and line height under Typography in the right panel. You load Inter from Google Fonts in Part 3.
+
 
 Each page has three frames:
 
