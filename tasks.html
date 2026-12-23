@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tasks | Study Planner</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header>
+      <a href="index.html"><img src="images/logo.svg" alt="Study Planner home" width="48" height="48"></a>
+      <p>Study Planner</p>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="tasks.html" aria-current="page">Tasks</a></li>
+          <li><a href="add-task.html">Add task</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main">
+      <h1>Tasks</h1>
+      <table>
+        <caption>My tasks for the rest of the semester</caption>
+        <thead>
+          <tr>
+            <th scope="col">Task</th>
+            <th scope="col">Course</th>
+            <th scope="col">Due</th>
+            <th scope="col">Priority</th>
+            <th scope="col">Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Lab 6: HTML Essentials</th>
+            <td>DCIT323</td>
+            <td><time datetime="2026-12-21">21 Dec</time></td>
+            <td>High</td>
+            <td>In progress</td>
+          </tr>
+          <tr>
+            <th scope="row">Database design report</th>
+            <td>DCIT305</td>
+            <td><time datetime="2026-12-23">23 Dec</time></td>
+            <td>High</td>
+            <td>Not started</td>
+          </tr>
+          <tr>
+            <th scope="row">Networks quiz</th>
+            <td>DCIT307</td>
+            <td><time datetime="2027-01-06">6 Jan</time></td>
+            <td>Medium</td>
+            <td>Not started</td>
+          </tr>
+          <tr>
+            <th scope="row">Algorithms problem set 4</th>
+            <td>DCIT301</td>
+            <td><time datetime="2027-01-08">8 Jan</time></td>
+            <td>Medium</td>
+            <td>In progress</td>
+          </tr>
+          <tr>
+            <th scope="row">Group project proposal</th>
+            <td>DCIT323</td>
+            <td><time datetime="2027-01-12">12 Jan</time></td>
+            <td>Low</td>
+            <td>Done</td>
+          </tr>
+        </tbody>
+      </table>
+      <p><a href="add-task.html">Add a task</a></p>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Ama Mensah</p>
+      <p><a href="mailto:amensah@st.ug.edu.gh">Email me</a></p>
+    </footer>
+  </body>
+</html>

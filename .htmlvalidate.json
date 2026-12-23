@@ -1,0 +1,16 @@
+{
+  "extends": ["html-validate:recommended", "html-validate:document"],
+  "rules": {
+    "heading-level": "error",
+    "input-missing-label": "error",
+    "no-inline-style": "error",
+    "void-style": "off",
+    "doctype-style": "off",
+    "no-trailing-whitespace": "off",
+    "attribute-boolean-style": "off",
+    "attribute-empty-style": "off",
+    "no-redundant-role": "error",
+    "long-title": "off",
+    "require-sri": "off"
+  }
+}

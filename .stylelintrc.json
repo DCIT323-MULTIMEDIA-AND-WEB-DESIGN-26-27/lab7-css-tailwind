@@ -1,0 +1,9 @@
+{
+  "extends": ["stylelint-config-recommended"],
+  "rules": {
+    "selector-max-id": 0,
+    "declaration-no-important": true,
+    "color-named": "never",
+    "length-zero-no-unit": null
+  }
+}
