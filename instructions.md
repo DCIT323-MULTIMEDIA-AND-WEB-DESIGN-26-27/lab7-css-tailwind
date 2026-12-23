@@ -2,8 +2,8 @@
 
 | | |
 | --- | --- |
-| Due | Released Wednesday 23 December 2026 · Due Tuesday 5 January 2027 11:59pm, Resubmission · Wednesday 6 January 00:59am |
-| Late | Wednesday 6 January 4:59am, 20% Penalty |
+| Due | Released Wednesday 23 December 2026 · Due Tuesday 5 January 2027 7:00pm, Resubmission · Tuesday 5 January 8:00pm |
+| Late | Wednesday 6 January 12:00am (midnight), 20% Penalty |
 | Work | Individual |
 
 ## Overview
