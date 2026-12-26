@@ -21,7 +21,7 @@ Two screenshots of one of your four CSS pages: at 375px and at 1280px.
 
 ## Progress
 
-One screenshot at 375px for each step of Part 3, committed with that step's code.
+One screenshot at desktop width for each step of Part 3, committed with that step's code.
 
 - Step 1:
 - Step 2:
