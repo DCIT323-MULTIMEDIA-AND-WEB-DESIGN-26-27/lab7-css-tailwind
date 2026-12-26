@@ -329,9 +329,9 @@ Build the page in these seven steps, in order. Each step ends with a screenshot 
 
 At the end of each step:
 
-1. With `npm run dev` running, open `landing.html` in Chrome at **375px** wide (device mode, Ctrl+Shift+M), the phone layout you built first.
-2. Take a screenshot of the section or sections you just built, not the whole page: press Win+Shift+S and select them. Save it as the file in the table, in a `progress/` folder at the root of your repository. Keep each file smaller than 500 KB.
-3. Show it in the README under "Progress", on its step's line: `- Step 2: ![Hero](progress/step2.png)`. In VS Code you can paste the screenshot straight into `README.md` with Ctrl+V; then move the image file it creates into `progress/`, rename it, and fix the link to match.
+1. With `npm run dev` running, open `landing.html` in Chrome at **desktop width**: 1440px in device mode (Ctrl+Shift+M), or a full-screen window on a laptop. You build the phone layout first, so finish each step's `md:` and `lg:` classes before you take the screenshot.
+2. Take a screenshot of the section or sections you just built, not the whole page: press Win+Shift+S and select them. Save it as the file in the table, in a `progress/` folder at the root of your repository. Keep each file smaller than 1 MB.
+3. Show it in the README under "Progress", on its step's line, written exactly like this, with the `!` and no space before the `(`: `- Step 2: ![Hero](progress/step2.png)`. In VS Code you can paste the screenshot straight into `README.md` with Ctrl+V; then move the image file it creates into `progress/`, rename it, and fix the link to match.
 4. Run `npm run build`, and commit the screenshot, the README and your code together, with a message that names the step, such as `Step 2: build the hero`.
 
 Each screenshot must be committed in the same commit as the code it shows, one step at a time. Screenshots added all at once at the end don't count.
