@@ -1,1 +1,394 @@
-/* Lab 7, Parts 1 to 3: your styles for index.html, tasks.html, add-task.html and about.html. */
+/* Lab 7, Parts 1 and 2: styles for the Study Planner pages. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--color-cream);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+:root {
+  --color-navy: #0c1f4b;
+  --color-navy-hover: #19356f;
+  --color-gold: #b08d57;
+  --color-cream: #f6f5f1;
+  --color-white: #ffffff;
+  --color-text: #2f3440;
+  --color-muted: #5b6170;
+  --color-line: #e2ded4;
+  --color-focus: #2b5bd7;
+  --color-error: #b3261e;
+  --font-body: system-ui, "Segoe UI", Roboto, sans-serif;
+  --font-display: Georgia, "Times New Roman", serif;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 1.5rem;
+  --space-5: 2rem;
+  --space-6: 3rem;
+  --radius: 0.75rem;
+  --shadow: 0 4px 12px rgb(12 31 75 / 0.08);
+}
+
+h1,
+h2,
+h3 {
+  color: var(--color-navy);
+  font-family: var(--font-display);
+  line-height: 1.2;
+}
+
+h1 {
+  font-size: 2.25rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+}
+
+p {
+  max-width: 65ch;
+}
+
+a {
+  color: var(--color-navy);
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.2em;
+}
+
+.skip-link {
+  position: absolute;
+  z-index: 1;
+  top: var(--space-3);
+  left: var(--space-3);
+  padding: var(--space-2) var(--space-3);
+  transform: translateY(-200%);
+  border-radius: var(--radius);
+  background: var(--color-white);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+header,
+main,
+footer {
+  width: min(100% - 2rem, 70rem);
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+  padding-block: var(--space-3);
+}
+
+header > a {
+  flex: 0 0 auto;
+}
+
+header > p {
+  margin: 0;
+  color: var(--color-white);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+}
+
+body > header {
+  position: relative;
+  width: 100%;
+  padding-inline: max(1rem, calc((100% - 70rem) / 2));
+  background: var(--color-navy);
+}
+
+header nav {
+  flex-basis: 100%;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+  padding-block: var(--space-2);
+  color: var(--color-white);
+  text-decoration: none;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 3px;
+}
+
+a:hover {
+  text-decoration-thickness: 0.16em;
+  text-underline-offset: 0.28em;
+}
+
+nav a:hover,
+nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--color-gold);
+  text-decoration-thickness: 0.2em;
+  text-underline-offset: 0.35em;
+}
+
+main {
+  min-height: 60vh;
+  padding-block: var(--space-5);
+}
+
+main > h1 {
+  margin-top: 0;
+}
+
+article,
+aside,
+figure,
+form,
+.table-wrap {
+  margin-block: var(--space-4);
+}
+
+article section,
+aside,
+figure,
+form,
+.table-wrap {
+  padding: var(--space-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+  background: var(--color-white);
+  box-shadow: var(--shadow);
+}
+
+article section + section {
+  margin-top: var(--space-3);
+}
+
+article section h3,
+aside h2 {
+  margin-top: 0;
+}
+
+aside ul {
+  padding-left: 1.25rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--color-white);
+  text-align: left;
+}
+
+caption {
+  padding: var(--space-3);
+  color: var(--color-muted);
+  font-weight: 600;
+  text-align: left;
+}
+
+th,
+td {
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-line);
+}
+
+thead {
+  background: var(--color-navy);
+  color: var(--color-white);
+}
+
+tbody tr:nth-child(even) {
+  background: var(--color-cream);
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.table-wrap table {
+  min-width: 42rem;
+}
+
+form {
+  max-width: 38rem;
+}
+
+form > p {
+  display: grid;
+  gap: var(--space-1);
+  margin-block: 0 var(--space-3);
+}
+
+input:not([type="radio"], [type="checkbox"]),
+select,
+textarea {
+  width: 100%;
+  max-width: 30rem;
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-3);
+  border: 1px solid var(--color-muted);
+  border-radius: 0.35rem;
+  background: var(--color-white);
+  color: var(--color-text);
+  font: inherit;
+}
+
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border: 2px solid var(--color-error);
+}
+
+fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+  margin: 0 0 var(--space-3);
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius);
+}
+
+fieldset legend {
+  padding-inline: var(--space-1);
+  font-weight: 700;
+}
+
+fieldset label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+button {
+  min-height: 2.75rem;
+  padding: var(--space-2) var(--space-4);
+  border: 0;
+  border-radius: var(--radius);
+  background: var(--color-navy);
+  color: var(--color-white);
+  cursor: pointer;
+  font: inherit;
+}
+
+button:hover {
+  background: var(--color-navy-hover);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+figure img,
+main > img {
+  border-radius: var(--radius);
+}
+
+figcaption {
+  margin-top: var(--space-2);
+  color: var(--color-muted);
+}
+
+iframe {
+  width: 100%;
+  max-width: 38rem;
+  border: 0;
+  border-radius: var(--radius);
+}
+
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: var(--space-3);
+  border-top: 1px solid var(--color-line);
+  color: var(--color-muted);
+}
+
+footer p {
+  margin: 0;
+}
+
+.home {
+  display: grid;
+  grid-template-areas:
+    "intro"
+    "plan"
+    "related";
+  gap: var(--space-3);
+}
+
+.home > .intro {
+  grid-area: intro;
+}
+
+.home > article {
+  grid-area: plan;
+}
+
+.home > aside {
+  grid-area: related;
+}
+
+.home article,
+.home aside {
+  margin: 0;
+}
+
+.home article > h2 {
+  margin-top: 0;
+}
+
+@media (min-width: 48rem) {
+  header {
+    flex-wrap: nowrap;
+  }
+
+  header nav {
+    flex-basis: auto;
+    margin-left: auto;
+  }
+
+  nav ul {
+    justify-content: flex-end;
+  }
+}
+
+@media (min-width: 64rem) {
+  .home {
+    grid-template-areas:
+      "intro intro"
+      "plan related";
+    grid-template-columns: 2fr 1fr;
+  }
+}
